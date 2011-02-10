@@ -12,7 +12,7 @@ Some possible strategies:
   - Refine recommendation using heuristics such as most popular packages, least buggy packages etc;
   - Refine recommendation by considering users profiles;
   - Collaboration through content;
-  - Switch between basic recommender, depending on the situation
+  - Switch between basic recommenders, depending on the situation;
   - Combining results from different recommenders into an unique recommendation list.
 
 Key points:
